@@ -46,4 +46,8 @@ public:
             // Step 4
             newNode->next = START;
 
+            // Step 5
+            if (START != NULL)
+                START->prev = newNode;
+
             
